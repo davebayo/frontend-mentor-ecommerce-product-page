@@ -1,0 +1,177 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(0, 0%, 100%);
+    font-family:'Kumbh Sans';
+}
+
+/* Container */
+.container {
+    width: 1040px;
+    margin: 0 auto;
+}
+
+/* HEADER */
+header {
+    padding: 30px 0;
+    border-bottom: 1px solid hsl(220, 14%, 75%);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.first-nav {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+ul {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    list-style: none;
+    color: hsl(220, 14%, 75%);
+    font-size: 14px;
+}
+
+.second-nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+/* MAIN */
+main {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    margin-top: 100px;
+}
+
+.product-img {
+    display: flex;
+    flex-direction: column;
+}
+
+.product-img-big {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.product-img > div {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+
+    img {
+        width: 100px;
+        border-radius: 10px;
+    }
+}
+
+.thumbnail-one {
+    border: 2px solid hsl(26, 100%, 55%);
+    opacity: 0.5px;
+}
+
+/* PRODUCT TEST */
+.product-text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    h4 {
+        text-transform: uppercase;
+        color: hsl(220, 14%, 75%);
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+
+    .description {
+        color: hsl(220, 14%, 75%);
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .price {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+            p {
+                font-size: 20px;
+                font-weight: 700;
+            }
+
+            span {
+                background-color: hsl(220, 13%, 13%);
+                color: hsl(0, 0%, 100%);
+                padding: 4px 8px;
+                font-size: 12px;
+                border-radius: 5px;
+            }
+        }
+
+        .justgimmemymoney {
+            color: hsl(220, 14%, 75%);
+            font-weight: 600;
+        }
+
+        .increament {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+
+            .btn {
+                display: flex;
+                background-color: hsl(220, 14%, 75%);
+                border-radius: 5px;
+
+                p {
+                   padding: 10px 20px;
+                }
+
+                .sign {
+                    color: hsl(26, 100%, 55%);
+                    font-size: 18px;
+                }
+              
+            }
+
+            .cart {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                border-radius: 5px;
+                background-color: hsl(26, 100%, 55%);
+                padding: 10px 30px;
+
+                img {
+                    width: 20px;
+                }
+
+                p {
+                    color: hsl(220, 13%, 13%);
+                    font-weight: 600;
+                }
+            }
+        }
+    }
